@@ -1,0 +1,37 @@
+{
+  "totalRevenue": 150000.5,
+  "totalExpenses": 85000.0,
+  "totalBudgetsCount": 120,
+  "totalAppointmentsCount": 450,
+  "conversionRate": 58.5,
+  "avgTicket": 2500.0,
+  "avgTicket30Days": 2650.0,
+  "avgTicketPrivate": 4200.0,
+  "avgTicketInsurance": 1500.0,
+  "cancellationVolume": 18,
+  "volumePrivate": 65,
+  "volumeInsurance": 85,
+  "specialties": [
+    { "name": "Implante", "value": 45000, "count": 15 },
+    { "name": "Ortodontia", "value": 32000, "count": 22 }
+  ],
+  "cashFlow": [
+    { "month": "Jan", "receitas": 125000, "despesas": 80000 },
+    { "month": "Fev", "receitas": 140000, "despesas": 82000 }
+  ],
+  "budgetStats": [
+    { "status": "Aprovado", "count": 45, "value": 110000 },
+    { "status": "Rejeitado", "count": 12, "value": 25000 }
+  ],
+  "appointmentsByProcedure": [
+    { "name": "Limpeza", "count": 85 },
+    { "name": "Restauração", "count": 62 }
+  ],
+  "lists": {
+    "canceled": [],
+    "pendingBudgets": [],
+    "approvedBudgets": [],
+    "private": [],
+    "insurance": []
+  }
+}
